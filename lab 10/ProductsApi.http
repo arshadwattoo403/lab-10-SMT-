@@ -1,0 +1,47 @@
+@ProductsApi_HostAddress = http://localhost:5080
+
+### Get all products
+GET {{ProductsApi_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+### Get product by ID
+GET {{ProductsApi_HostAddress}}/api/products/1
+Accept: application/json
+
+###
+
+### Create a new product
+POST {{ProductsApi_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "USB-C Hub",
+  "description": "7-in-1 aluminum adapter with HDMI, USB 3.0, and SD card reader.",
+  "category": "Accessories",
+  "price": 39.99,
+  "stockQuantity": 30,
+  "isAvailable": true
+}
+
+###
+
+### Update an existing product
+PUT {{ProductsApi_HostAddress}}/api/products/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Wireless Ergonomic Mouse Pro",
+  "description": "Updated Bluetooth mouse with silent clicks and USB-C charging.",
+  "category": "Electronics",
+  "price": 34.99,
+  "stockQuantity": 40,
+  "isAvailable": true
+}
+
+###
+
+### Delete a product
+DELETE {{ProductsApi_HostAddress}}/api/products/5
